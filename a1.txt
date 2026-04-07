@@ -4,4 +4,7 @@ first branch
 
 changed
 second
+HEAD
 another change from master
+change from test branch
+test
